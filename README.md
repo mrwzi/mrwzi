@@ -29,11 +29,9 @@
 | [coop-search-desktop](https://github.com/mrwzi/coop-search-desktop) | Local-first co-op and internship search matched to your profile |
 | [moni2go](https://github.com/mrwzi/moni2go) | Privacy-first money app for accounts, planning, and what-if analysis |
 | [accounting-business](https://github.com/mrwzi/accounting-business) | Self-hosted accounting workspace for small businesses |
+| [catch-the-price](https://github.com/mrwzi/catch-the-price) | Local price tracker for comparing listings, price history, and alerts |
 | [runner-process-manager](https://github.com/mrwzi/runner-process-manager) | Launch, monitor, and log multiple apps and scripts |
 | [market-decline-research](https://github.com/mrwzi/cost-of-selling-after-market-decline) | Independent undergraduate research on panic-selling and cash buffers |
 
-<br>
-
-<sub><code>contrib-heatmap.svg</code> is refreshed automatically every day by <a href="./.github/workflows/update-profile-art.yml">a GitHub Action</a>. The profile artwork is generated locally from <a href="./scripts">scripts in this repository</a>.</sub>
 
 </div>
