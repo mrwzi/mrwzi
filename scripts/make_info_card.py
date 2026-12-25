@@ -24,7 +24,7 @@ USER = "mahan"
 HOST = "mrwzi"
 ROWS = [
     ("School",     "University of Waterloo"),
-    ("Now",        "Building full-stack, fintech, and automation tools"),
+    ("Now",        "Building fintech and automation tools"),
     ("Focus",      "Local-first software · clear UI · reliable products"),
     ("Stack",      "Python · TypeScript · JavaScript · C# · React · Next.js · Electron"),
     ("Highlights", "Co-op search · money and accounting apps · process automation"),

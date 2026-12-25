@@ -7,7 +7,7 @@
 
 <h3><code>mahan@github ~ $ whoami</code></h3>
 
-<img src="./whoami.svg?v=uw-coop-1" width="860" alt="ASCII portrait of Mahan beside a terminal info card: University of Waterloo student building full-stack, fintech, and automation tools" />
+<img src="./whoami.svg?v=uw-coop-2" width="860" alt="ASCII portrait of Mahan beside a terminal info card: University of Waterloo student building fintech and automation tools" />
 
 <br>
 
