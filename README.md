@@ -11,7 +11,7 @@
 
 <br><br>
 
-<img src="./info-card.svg" width="620" alt="Mahan Heidari — University of Waterloo student building full-stack, fintech, and automation tools" />
+<img src="./info-card.svg?v=uw-coop-1" width="700" alt="Mahan Heidari — University of Waterloo student building full-stack, fintech, and automation tools" />
 
 <br>
 
@@ -28,13 +28,13 @@
 
 <h3><code>mahan@github ~ $ ls ~/featured-projects</code></h3>
 
-<p>
-<a href="https://github.com/mrwzi/coop-search-desktop"><b>coop-search-desktop</b></a> — local-first co-op and internship search matched to your profile<br>
-<a href="https://github.com/mrwzi/moni2go"><b>moni2go</b></a> — privacy-first money app for accounts, planning, and what-if analysis<br>
-<a href="https://github.com/mrwzi/accounting-business"><b>accounting-business</b></a> — self-hosted accounting workspace for small businesses<br>
-<a href="https://github.com/mrwzi/runner-process-manager"><b>runner-process-manager</b></a> — launch, monitor, and log multiple apps and scripts<br>
-<a href="https://github.com/mrwzi/cost-of-selling-after-market-decline"><b>market-decline-research</b></a> — independent undergraduate research on panic-selling and cash buffers
-</p>
+| Project | What it does |
+| --- | --- |
+| [coop-search-desktop](https://github.com/mrwzi/coop-search-desktop) | Local-first co-op and internship search matched to your profile |
+| [moni2go](https://github.com/mrwzi/moni2go) | Privacy-first money app for accounts, planning, and what-if analysis |
+| [accounting-business](https://github.com/mrwzi/accounting-business) | Self-hosted accounting workspace for small businesses |
+| [runner-process-manager](https://github.com/mrwzi/runner-process-manager) | Launch, monitor, and log multiple apps and scripts |
+| [market-decline-research](https://github.com/mrwzi/cost-of-selling-after-market-decline) | Independent undergraduate research on panic-selling and cash buffers |
 
 <br>
 
