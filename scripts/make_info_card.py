@@ -23,11 +23,11 @@ CARD_COL_W = 490
 USER = "mahan"
 HOST = "mrwzi"
 ROWS = [
-    ("Now",        "Building AI systems for crypto trading and exchange tools"),
-    ("Prev",       "Business websites, secure apps, encrypted chat, DCA investing tools"),
-    ("Stack",      "Python · JavaScript · HTML · CSS · Blockchain · Crypto Networks · AI Agents"),
-    ("Highlights", "Full-stack development · UI design · Blockchain · Local AI training"),
-    ("Learning",   "Deepening my understanding of AI, prompting, and agent workflows"),
+    ("School",     "University of Waterloo"),
+    ("Now",        "Building full-stack, fintech, and automation tools"),
+    ("Focus",      "Local-first software · clear UI · reliable products"),
+    ("Stack",      "Python · TypeScript · JavaScript · C# · React · Next.js · Electron"),
+    ("Highlights", "Co-op search · money and accounting apps · process automation"),
     ("Reach",      "@mrwzi · wzitrade.com · accdivide.com"),
 ]
 # ------------------------------------------------------------------------------
