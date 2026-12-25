@@ -1,30 +1,22 @@
-<div align="center">
+# Mahan Heidari
 
-<h3><code>mahan@github ~ $ ./contributions.sh</code></h3>
-<img src="./contrib-heatmap.svg" width="860" alt="Contribution heatmap, last 12 months" />
+University of Waterloo student building practical full-stack, fintech, and automation tools — with a focus on local-first software, clear interfaces, and products people can actually use.
 
-<br><br>
+I also build and operate live web products: [WziTrade](https://wzitrade.com/) and [AccDivide](https://accdivide.com/).
 
-<h3><code>mahan@github ~ $ whoami</code></h3>
+## Featured projects
 
-<img src="./avi-ascii.svg" width="360" alt="ASCII portrait" />
+- **[Co-op Search Desktop](https://github.com/mrwzi/coop-search-desktop)** — Local-first TypeScript desktop app that searches co-op and internship listings and matches them to a saved profile. No account or cloud server required.
+- **[moni2go](https://github.com/mrwzi/moni2go)** — Privacy-first personal money app built with Next.js, React, TypeScript, and Supabase for accounts, planning, and transparent what-if analysis.
+- **[Accounting Business](https://github.com/mrwzi/accounting-business)** — Self-hosted Python accounting workspace for small businesses, with local setup, SQLite storage, deployment documentation, and regression tests.
+- **[IBKR DCA Helper](https://github.com/mrwzi/IBKR-DCA-Helper)** — Local-first Electron desktop app for tracking recurring investments and safely reconciling them with Interactive Brokers activity statements.
+- **[Runner Process Manager](https://github.com/mrwzi/runner-process-manager)** — Python process manager and desktop control center for launching, stopping, monitoring, and logging multiple apps and scripts.
+- **[The Cost of Selling After a Market Decline](https://github.com/mrwzi/cost-of-selling-after-market-decline)** — Independent undergraduate research backtesting panic-selling, ETF investing, and cash-buffer strategies.
 
-<br><br>
+## Tools I use
 
-<img src="./info-card.svg" width="620" alt="Profile info card" />
+Python · TypeScript · JavaScript · C# · Next.js · React · Electron · SQLite · Supabase/Postgres · GitHub Actions
 
-<br>
+## Currently interested in
 
-<h3><code>mahan@github ~ $ cat contact.txt</code></h3>
-
-<p>
-<a href="https://wzitrade.com/"><img src="https://img.shields.io/badge/Website-wzitrade.com-39d353?style=for-the-badge&labelColor=161b22&color=0d1117" alt="WziTrade" /></a>
-<a href="https://accdivide.com/"><img src="https://img.shields.io/badge/Website-accdivide.com-58a6ff?style=for-the-badge&labelColor=161b22&color=0d1117" alt="AccDivide" /></a>
-<a href="https://github.com/mrwzi"><img src="https://img.shields.io/badge/GitHub-@mrwzi-c9d1d9?style=for-the-badge&logo=github&logoColor=c9d1d9&labelColor=161b22&color=0d1117" alt="GitHub" /></a>
-</p>
-
-<br>
-
-<sub><code>contrib-heatmap.svg</code> is refreshed automatically every day by <a href="./.github/workflows/update-profile-art.yml">a GitHub Action</a>. The profile artwork is generated locally from <a href="./scripts">scripts in this repository</a>.</sub>
-
-</div>
+Local-first and privacy-respecting software, fintech tools, desktop automation, and building reliable products end to end.
