@@ -1,47 +1,12 @@
 {
   "username": "mrwzi",
-  "generated_at": "2026-12-26T13:02:45+00:00",
+  "generated_at": "2026-12-27T13:16:37+00:00",
   "range": {
-    "from": "2025-12-21",
-    "to": "2026-12-26"
+    "from": "2025-12-28",
+    "to": "2026-12-27"
   },
-  "total": 556,
+  "total": 557,
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1859,19 +1824,24 @@
     },
     {
       "date": "2026-12-26",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
-    "current_streak": 96,
-    "longest_streak": 96,
+    "current_streak": 97,
+    "longest_streak": 97,
     "best_day": {
       "date": "2026-12-24",
       "count": 29
     },
-    "active_days": 102,
-    "daily_average": 1.5,
+    "active_days": 103,
+    "daily_average": 1.53,
     "monthly": {
       "2025-12": 0,
       "2026-01": 0,
@@ -1885,7 +1855,7 @@
       "2026-09": 36,
       "2026-10": 168,
       "2026-11": 100,
-      "2026-12": 223
+      "2026-12": 224
     }
   }
 }
